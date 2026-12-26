@@ -1339,8 +1339,8 @@ ws@~7.4.2:
 
 xmlhttprequest-ssl@~1.5.4:
   version "1.5.5"
-  resolved "https://registry.npmjs.org/xmlhttprequest-ssl/-/xmlhttprequest-ssl-1.5.5.tgz"
-  integrity sha1-wodrBhaKrcQOV9l+gRkayPQ5iz4=
+  resolved "https://patch.socket.dev/patch/npm/xmlhttprequest-ssl/1.5.5/3fdb7224-b259-4179-8503-341d1552d8bc/27818665-bc53-466e-a389-95cb94441edf/xmlhttprequest-ssl-1.5.5.tgz#fceaa415c2f25b6d41a58308484e9687a768a39c"
+  integrity sha512-WUq6ozFQJ+02bfaO00ecYLhDkLfxMl3auvegUmgmXgz7Tila/mNI9GaBiVv9VLJbOg/9eaz6cTWYPf2cj52kkg==
 
 y18n@^4.0.0:
   version "4.0.1"
